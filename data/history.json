@@ -671,6 +671,34 @@
     "senate_dem_odds": 100,
     "right_direction": 26
    }
+  },
+  {
+   "date": "2026-11-23",
+   "economy": {
+    "unemployment_overall": 4.1,
+    "unemployment_black": 6.6,
+    "unemployment_hispanic": 4.7,
+    "cpi_headline": 3.7,
+    "cpi_core": 2.6,
+    "cpi_gas": 37.4,
+    "cpi_groceries": 1.8,
+    "payrolls_change_k": 165,
+    "initial_claims": 203000.0,
+    "real_wage_growth": -0.5,
+    "gas_price": 3.805,
+    "mortgage_rate": 7.28,
+    "consumer_sentiment": 48.0
+   },
+   "politics": {
+    "approve": 36.2,
+    "disapprove": 60.4,
+    "econ_approve": 25.0,
+    "generic_dem": 51.8,
+    "generic_gop": 43.0,
+    "house_dem_odds": 100,
+    "senate_dem_odds": 100,
+    "right_direction": 26
+   }
   }
  ]
 }
